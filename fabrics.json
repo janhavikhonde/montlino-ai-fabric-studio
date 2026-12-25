@@ -1,0 +1,453 @@
+[
+  {
+    "code": "WLS-01",
+    "name": "Cherry Blossom",
+    "src": "img-031.jpg",
+    "category": "Solid",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.24,
+      0.34,
+      0.68,
+      0.3
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-02",
+    "name": "Opulent Tangerine",
+    "src": "img-061.jpg",
+    "category": "Solid",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.12,
+      0.36,
+      0.74,
+      0.31
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-03",
+    "name": "Sand Dune",
+    "src": "img-069.jpg",
+    "category": "Solid",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.04,
+      0.29,
+      0.9,
+      0.65
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-04",
+    "name": "Monsoon Grey",
+    "src": "img-063.jpg",
+    "category": "Solid",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.06,
+      0.31,
+      0.86,
+      0.64
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-05",
+    "name": "Lush Turquoise",
+    "src": "1000202644.webp",
+    "category": "Solid",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.13,
+      0.34,
+      0.77,
+      0.35
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish"
+  },
+  {
+    "code": "WLS-06",
+    "name": "Marine Turquoise",
+    "src": "img-053.jpg",
+    "category": "Solid",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.04,
+      0.3,
+      0.91,
+      0.65
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-07",
+    "name": "Coral Blue",
+    "src": "img-039.jpg",
+    "category": "Solid",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.05,
+      0.31,
+      0.89,
+      0.64
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-10",
+    "name": "Moroccan Blue Plaid",
+    "src": "img-051.jpg",
+    "category": "Plaid",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.04,
+      0.3,
+      0.92,
+      0.65
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-11",
+    "name": "Cherry Blossom Windowpane",
+    "src": "img-041.jpg",
+    "category": "Windowpane",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.15,
+      0.43,
+      0.75,
+      0.24
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-12",
+    "name": "Opulent Tangerine Windowpane",
+    "src": "img-049.jpg",
+    "category": "Windowpane",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.05,
+      0.31,
+      0.9,
+      0.64
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-13",
+    "name": "Sand Dune Windowpane",
+    "src": "1000202648.webp",
+    "category": "Windowpane",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.17,
+      0.37,
+      0.77,
+      0.36
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish"
+  },
+  {
+    "code": "WLS-14",
+    "name": "Coral Blue Windowpane",
+    "src": "img-065.jpg",
+    "category": "Windowpane",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.12,
+      0.36,
+      0.75,
+      0.32
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-15",
+    "name": "Sky Blue Windowpane",
+    "src": "img-055.jpg",
+    "category": "Windowpane",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.04,
+      0.32,
+      0.9,
+      0.63
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-16",
+    "name": "Moroccan Blue Windowpane",
+    "src": "img-059.jpg",
+    "category": "Windowpane",
+    "composition": "78% wool · 11% linen · 8% silk · 3% Lycra",
+    "crop": [
+      0.04,
+      0.32,
+      0.9,
+      0.63
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-17",
+    "name": "Light Grey Hopsack",
+    "src": "img-043.jpg",
+    "category": "Hopsack",
+    "composition": "88% wool · 5% linen · 6% silk · 1% Lycra",
+    "crop": [
+      0.05,
+      0.24,
+      0.87,
+      0.42
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-18",
+    "name": "Steel Grey Hopsack",
+    "src": "img-067.jpg",
+    "category": "Hopsack",
+    "composition": "88% wool · 5% linen · 6% silk · 1% Lycra",
+    "crop": [
+      0.05,
+      0.36,
+      0.9,
+      0.59
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-19",
+    "name": "Marine Blue Hopsack",
+    "src": "img-047.jpg",
+    "category": "Hopsack",
+    "composition": "88% wool · 5% linen · 6% silk · 1% Lycra",
+    "crop": [
+      0.06,
+      0.38,
+      0.86,
+      0.57
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-20",
+    "name": "Moroccan Blue Hopsack",
+    "src": "1000202652.webp",
+    "category": "Hopsack",
+    "composition": "88% wool · 5% linen · 6% silk · 1% Lycra",
+    "crop": [
+      0.18,
+      0.37,
+      0.7,
+      0.28
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish"
+  },
+  {
+    "code": "WLS-21",
+    "name": "Opulent Tangerine Hopsack",
+    "src": "img-057.jpg",
+    "category": "Hopsack",
+    "composition": "88% wool · 5% linen · 6% silk · 1% Lycra",
+    "crop": [
+      0.23,
+      0.23,
+      0.7,
+      0.31
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-22",
+    "name": "Steel Grey Hopsack Windowpane",
+    "src": "img-021.jpg",
+    "category": "Hopsack checks",
+    "composition": "78% wool · 11% linen · 10% silk · 1% Lycra",
+    "crop": [
+      0.06,
+      0.28,
+      0.83,
+      0.31
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-23",
+    "name": "Marine Blue Hopsack Windowpane",
+    "src": "img-023.jpg",
+    "category": "Hopsack checks",
+    "composition": "78% wool · 11% linen · 10% silk · 1% Lycra",
+    "crop": [
+      0.04,
+      0.42,
+      0.9,
+      0.51
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish",
+    "review": false
+  },
+  {
+    "code": "WLS-24",
+    "name": "Sand Dune Hopsack Checks",
+    "src": "1000202678.webp",
+    "category": "Hopsack checks",
+    "composition": "88% wool · 5% linen · 6% silk · 1% Lycra",
+    "crop": [
+      0.14,
+      0.42,
+      0.68,
+      0.24
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish"
+  },
+  {
+    "code": "WLS-25",
+    "name": "Powder Blue Hopsack Checks",
+    "src": "1000202674.webp",
+    "category": "Hopsack checks",
+    "composition": "88% wool · 5% linen · 6% silk · 1% Lycra",
+    "crop": [
+      0.18,
+      0.42,
+      0.67,
+      0.25
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish"
+  },
+  {
+    "code": "WLS-26",
+    "name": "Marine Blue Hopsack Checks",
+    "src": "1000202670.webp",
+    "category": "Hopsack checks",
+    "composition": "88% wool · 5% linen · 6% silk · 1% Lycra",
+    "crop": [
+      0.12,
+      0.4,
+      0.7,
+      0.25
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish"
+  },
+  {
+    "code": "WLS-27",
+    "name": "Forest Green Hopsack Checks",
+    "src": "1000202666.webp",
+    "category": "Hopsack checks",
+    "composition": "88% wool · 5% linen · 6% silk · 1% Lycra",
+    "crop": [
+      0.25,
+      0.38,
+      0.59,
+      0.25
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish"
+  },
+  {
+    "code": "WLS-28",
+    "name": "Moroccan Blue Hopsack Checks",
+    "src": "1000202656.webp",
+    "category": "Hopsack checks",
+    "composition": "88% wool · 5% linen · 6% silk · 1% Lycra",
+    "crop": [
+      0.28,
+      0.4,
+      0.62,
+      0.24
+    ],
+    "collection": "WLS",
+    "width": "58 inch",
+    "finish": "Biella finish"
+  },
+  {
+    "code": "REVIEW-001",
+    "name": "Blue swatch · label not visible",
+    "src": "img-045.jpg",
+    "category": "Unverified",
+    "composition": "Composition not provided",
+    "crop": [
+      0.14,
+      0.05,
+      0.82,
+      0.88
+    ],
+    "collection": "Pending review",
+    "width": "",
+    "finish": "",
+    "review": true
+  }
+]
