@@ -1,7 +1,7 @@
 # MONTLINO Fabric Studio — practical assessment prototype
 
 ## Run
-Extract the ZIP and run `python3 -m http.server 8000` in its root, then open http://localhost:8000 in a browser. No API keys or internet access are needed. The hosted preview is private. The collection PDF is in `catalogue.pdf`.
+Extract the ZIP and run `python3 -m http.server 8000` in its root, then open http://localhost:8000 in a browser. No API keys or internet access are needed. Public demo: https://montlino-ai-fabric-studio.vercel.app/ The collection PDF is in `catalogue.pdf`.
 
 ## Demonstration
 1. Search by code (e.g. WLS-27), collection or name; filter by collection/category. Details shows the crop and original sample.
@@ -21,4 +21,4 @@ Extract the ZIP and run `python3 -m http.server 8000` in its root, then open htt
 Static prototype: Rs 0 incremental if existing/free hosting is available. No per-preview model calls. Production low-volume planning: hosting/storage/database Rs 1,000–4,000/month; OCR/AI Rs 500–3,000/month depending on usage. WhatsApp messaging costs and premium SaaS subscriptions separate. Estimated combined infrastructure/AI budget Rs 1,500–7,000/month before messaging, taxes and maintenance. Obtain quotes after volume/region/requirements are known.
 
 ## QA
-Prototype includes seeded library, code search, add form, independent jacket and trouser changes and automation page. No real ERP connection or calibrated color measurement. The original eight-sample screen walkthrough is assembled from screenshots; record the updated library separately for final submission.
+Prototype includes seeded library, code search, add form, independent jacket and trouser changes and automation page. No real ERP connection or calibrated color measurement. The updated demo walkthrough is a 40-second video created from screenshots of actual live website interactions; it is not continuous screen capture.
